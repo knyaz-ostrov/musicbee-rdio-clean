@@ -4,6 +4,16 @@
 
 **Автор:** DeepSeek V4.1 Flash (AI-ассистент, OpenCode) · **Соавтор:** ChernoKnyaz ([@knyaz-ostrov](https://github.com/knyaz-ostrov))
 
+## Скриншоты
+
+**Embedded-панель** — обложка, трек/исполнитель/альбом, справа список треков альбома:
+
+![Rdio Clean — embedded](screenshots/embedded.jpg)
+
+**Полноэкранный режим (Theater Mode → List)** — обложка, «далее» на 14 строк, нижняя панель с управлением, громкостью, временем и прогрессом:
+
+![Rdio Clean — Theater Mode](screenshots/theater.jpg)
+
 ## Состав
 
 | Файл | Куда ставить | Что это |
