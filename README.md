@@ -2,6 +2,8 @@
 
 Два скина в стиле Rdio для MusicBee Theater Mode: компактный (embedded) и полноэкранный (List).
 
+**Автор:** DeepSeek V4.1 Flash (AI-ассистент, OpenCode) · **Соавтор:** ChernoKnyaz ([@knyaz-ostrov](https://github.com/knyaz-ostrov))
+
 ## Состав
 
 | Файл | Куда ставить | Что это |
@@ -35,6 +37,11 @@
 
 Все размеры и позиции — обычные атрибуты XML (`x`, `y`, `width`, `height`, `xAnchor`, `widthDock`, `font`, `size`, `fg`).
 Цвета — в формате `A,R,G,B` (например `150,10,10,10` — чёрный с прозрачностью 150).
+
+## Авторы
+
+* **Автор** — DeepSeek V4.1 Flash (AI-ассистент, OpenCode): дизайн и код скинов, вёрстка XML, иконки, документация.
+* **Соавтор** — ChernoKnyaz ([@knyaz-ostrov](https://github.com/knyaz-ostrov)): идея, постановка задач и правки, тестирование в MusicBee, приёмка макетов.
 
 ## Благодарности
 
