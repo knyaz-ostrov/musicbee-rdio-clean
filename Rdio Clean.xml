@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- Rdio Clean (embedded)
+	     Based on Rdio Style (embedded) by the MusicBee community.
+	     Layout: album cover on the left, title / artist / album underneath it,
+	     album track list on the right. No timeline and no playback navigation. -->
+
+	<settings enableScaling="true" />
+
+	<!-- Background: blurred album cover, dimmed for text contrast -->
+	<element type="BackgroundAlbumCover" brightness="0.18" refreshInterval="EndOfTrack" />
+
+	<!-- Album cover -->
+	<element name="#Cover" type="AlbumCover" xAnchor="Panel.42" x="0" yAnchor="Panel.10" y="0" align="Top.Right" widthDock="Panel.Height.54" width="0" heightDock="Panel.Height.54" height="0" brightness="1.0" />
+
+	<!-- Track info directly under the cover -->
+	<element name="#TrackTitle" type="Field" id="Title" xAnchor="#Cover.Left" x="0" yAnchor="#Cover.Bottom" y="16" widthDock="x:#Cover.Right" width="0" align="left" font="Segoe UI" style="Bold" size="22" fg="245,245,245" />
+	<element name="#TrackArtist" type="Field" id="Artist" xAnchor="#Cover.Left" x="0" yAnchor="#TrackTitle.Bottom" y="9" widthDock="x:#Cover.Right" width="0" align="left" font="Segoe UI" style="Regular" size="15" fg="215,215,215" />
+	<element name="#TrackAlbum" type="Field" id="Album" xAnchor="#Cover.Left" x="0" yAnchor="#TrackArtist.Bottom" y="7" widthDock="x:#Cover.Right" width="0" align="left" font="Segoe UI" style="Italic" size="12" fg="165,165,165" />
+
+	<!-- Thin divider between the cover block and the track list -->
+	<element type="Block" xAnchor="#Cover.Right" x="16" yAnchor="#Cover.Top" y="0" width="1" heightDock="y:Panel.88" height="0" bg="45,255,255,255" />
+
+	<!-- Album track list (tracks of the album being played, not the playlist) -->
+	<element type="AlbumTracks" xAnchor="#Cover.Right" x="34" yAnchor="#Cover.Top" y="0" widthDock="x:Panel.96" width="0" heightDock="y:Panel.88" height="0" rowPadding="18" font="Segoe UI" style="Regular" size="11" fg="185,185,185" fg2="255,255,255" mouseOverFg="255,255,255">
+		<child id="Speaker" width="24" />
+		<child id="DiscAndTrackNo" align="left" font="Segoe UI" style="Regular" size="9" width="42" />
+		<child>  </child>
+		<child id="Title" widthDock="Panel.Width.28" width="0" />
+		<child>  </child>
+		<child id="Duration" width="48" align="right" font="Segoe UI" style="Regular" size="9" />
+	</element>
+</root>

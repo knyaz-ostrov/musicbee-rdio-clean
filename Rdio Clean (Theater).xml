@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- Rdio Clean (Theater)
+	     Fullscreen theater mode version of Rdio Clean (embedded).
+	     Album cover + track info on the left, upcoming tracks on the right,
+	     timeline, transport controls and volume in the bottom bar. -->
+
+	<settings enableScaling="true" />
+
+	<!-- Background: blurred album cover, dimmed for text contrast -->
+	<element type="BackgroundAlbumCover" brightness="0.18" refreshInterval="EndOfTrack" />
+
+	<!-- Album cover -->
+	<element name="#Cover" type="AlbumCover" xAnchor="Panel.42" x="0" yAnchor="Panel.10" y="0" align="Top.Right" widthDock="Panel.Height.54" width="0" heightDock="Panel.Height.54" height="0" brightness="1.0" />
+
+	<!-- Track info directly under the cover -->
+	<element name="#TrackTitle" type="Field" id="Title" xAnchor="#Cover.Left" x="0" yAnchor="#Cover.Bottom" y="16" widthDock="x:#Cover.Right" width="0" align="left" font="Segoe UI" style="Bold" size="22" fg="245,245,245" />
+	<element name="#TrackArtist" type="Field" id="Artist" xAnchor="#Cover.Left" x="0" yAnchor="#TrackTitle.Bottom" y="9" widthDock="x:#Cover.Right" width="0" align="left" font="Segoe UI" style="Regular" size="15" fg="215,215,215" />
+	<element name="#TrackAlbum" type="Field" id="Album" xAnchor="#Cover.Left" x="0" yAnchor="#TrackArtist.Bottom" y="7" widthDock="x:#Cover.Right" width="0" align="left" font="Segoe UI" style="Italic" size="12" fg="165,165,165" />
+
+	<!-- Thin divider between the cover block and the upcoming list -->
+	<element type="Block" xAnchor="#Cover.Right" x="16" yAnchor="#Cover.Top" y="0" width="1" heightDock="y:Panel.84" height="0" bg="45,255,255,255" />
+
+	<!-- Upcoming tracks container -->
+	<element name="#UpNext" type="Block" xAnchor="#Cover.Right" x="34" yAnchor="#Cover.Top" y="0" widthDock="x:Panel.88" width="0" heightDock="y:Panel.84" height="0" bg="0,0,0,0" />
+
+	<element type="Text" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.Top" y="0" widthDock="x:#UpNext.Right" width="0" font="Segoe UI" style="Bold" size="8" fg="130,130,130">ДАЛЕЕ</element>
+
+	<!-- Upcoming track 1 -->
+	<element name="#T1" type="Field" id="Tracks[1]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.8" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[1]" xAnchor="#UpNext.Left" x="0" yAnchor="#T1.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[1]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.8" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 2 -->
+	<element name="#T2" type="Field" id="Tracks[2]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.15" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[2]" xAnchor="#UpNext.Left" x="0" yAnchor="#T2.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[2]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.15" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 3 -->
+	<element name="#T3" type="Field" id="Tracks[3]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.21" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[3]" xAnchor="#UpNext.Left" x="0" yAnchor="#T3.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[3]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.21" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 4 -->
+	<element name="#T4" type="Field" id="Tracks[4]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.28" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[4]" xAnchor="#UpNext.Left" x="0" yAnchor="#T4.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[4]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.28" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 5 -->
+	<element name="#T5" type="Field" id="Tracks[5]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.34" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[5]" xAnchor="#UpNext.Left" x="0" yAnchor="#T5.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[5]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.34" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 6 -->
+	<element name="#T6" type="Field" id="Tracks[6]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.41" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[6]" xAnchor="#UpNext.Left" x="0" yAnchor="#T6.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[6]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.41" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 7 -->
+	<element name="#T7" type="Field" id="Tracks[7]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.47" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[7]" xAnchor="#UpNext.Left" x="0" yAnchor="#T7.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[7]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.47" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 8 -->
+	<element name="#T8" type="Field" id="Tracks[8]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.54" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[8]" xAnchor="#UpNext.Left" x="0" yAnchor="#T8.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[8]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.54" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 9 -->
+	<element name="#T9" type="Field" id="Tracks[9]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.60" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[9]" xAnchor="#UpNext.Left" x="0" yAnchor="#T9.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[9]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.60" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 10 -->
+	<element name="#T10" type="Field" id="Tracks[10]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.67" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[10]" xAnchor="#UpNext.Left" x="0" yAnchor="#T10.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[10]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.67" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 11 -->
+	<element name="#T11" type="Field" id="Tracks[11]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.73" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[11]" xAnchor="#UpNext.Left" x="0" yAnchor="#T11.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[11]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.73" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 12 -->
+	<element name="#T12" type="Field" id="Tracks[12]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.80" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[12]" xAnchor="#UpNext.Left" x="0" yAnchor="#T12.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[12]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.80" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 13 -->
+	<element name="#T13" type="Field" id="Tracks[13]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.86" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[13]" xAnchor="#UpNext.Left" x="0" yAnchor="#T13.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[13]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.86" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Upcoming track 14 -->
+	<element name="#T14" type="Field" id="Tracks[14]" xAnchor="#UpNext.Left" x="0" yAnchor="#UpNext.93" y="0" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Bold" size="11" fg="235,235,235" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Title" />
+	</element>
+	<element type="Field" id="Tracks[14]" xAnchor="#UpNext.Left" x="0" yAnchor="#T14.Bottom" y="3" widthDock="x:Panel.82" width="0" font="Segoe UI" style="Regular" size="9" fg="160,160,160" mouseOverFg="255,255,255" onClick="PlayNow">
+		<child id="Artist" />
+	</element>
+	<element type="Field" id="Tracks[14]" xAnchor="Panel.82" x="0" yAnchor="#UpNext.93" y="0" widthDock="x:Panel.88" width="0" align="right" font="Segoe UI" style="Regular" size="9" fg="145,145,145">
+		<child id="Duration" />
+	</element>
+	<!-- Bottom controls sit directly on the background image (no backdrop strip) -->
+	<!-- Custom transport buttons: regular elements, so they never auto-hide -->
+	<element type="Icon" image="Images\Rdio Clean\Prev.png" x="20" yAnchor="Panel.Bottom" y="-46" width="32" height="32" onClick="PlayPrevious" />
+	<element type="Icon" image="Images\Rdio Clean\Play.png" x="56" yAnchor="Panel.Bottom" y="-48" width="36" height="36" onClick="PlayPause" visibleTrigger="NotPlaying" />
+	<element type="Icon" image="Images\Rdio Clean\Pause.png" x="56" yAnchor="Panel.Bottom" y="-48" width="36" height="36" onClick="PlayPause" visibleTrigger="Playing" />
+	<element type="Icon" image="Images\Rdio Clean\Next.png" x="96" yAnchor="Panel.Bottom" y="-46" width="32" height="32" onClick="PlayNext" />
+
+	<!-- Standalone volume slider (click the speaker icon to mute) -->
+	<element type="VolumeSlider" x="144" yAnchor="Panel.Bottom" y="-44" width="120" height="22" fg="225,225,225" />
+
+	<!-- Zero-size PlayerBar only defines the colours used for the player icons -->
+	<element type="PlayerBar" x="0" yAnchor="Panel.Top" y="0" width="0" height="0" bg="0,0,0,0" bdr="0,0,0,0" fg="235,235,235" fg2="170,170,170" />
+
+	<element type="ProgressPosition" xAnchor="Panel.Right" x="-174" yAnchor="Panel.Bottom" y="-40" width="150" align="right" font="Segoe UI" style="Regular" size="10" fg="180,180,180" />
+	<element type="ProgressBar" x="0" yAnchor="Panel.Bottom" y="-3" widthDock="Panel" width="0" height="3" fg="235,235,235" bg="40,255,255,255" />
+</root>
+
+
